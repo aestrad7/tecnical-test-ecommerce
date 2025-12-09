@@ -1,0 +1,4 @@
+Optimal Threshold: 0.670000
+Precision: 0.5161
+Recall: 0.0317
+Net Savings: $7.80
