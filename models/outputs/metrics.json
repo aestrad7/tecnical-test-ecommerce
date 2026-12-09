@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "threshold": 0.5,
+    "accuracy": 0.7475,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5525,
+    "pr_auc": 0.2976,
+    "tn": 1495,
+    "fp": 0,
+    "fn": 505,
+    "tp": 0,
+    "total_cost": 9090.0,
+    "cost_without_model": 9090.0,
+    "net_savings": 0.0
+  },
+  "improved": {
+    "threshold": 0.5,
+    "accuracy": 0.5535,
+    "precision": 0.3163,
+    "recall": 0.6614,
+    "f1": 0.4279,
+    "roc_auc": 0.6078,
+    "pr_auc": 0.3345,
+    "tn": 773,
+    "fp": 722,
+    "fn": 171,
+    "tp": 334,
+    "total_cost": 10153.8,
+    "cost_without_model": 9090.0,
+    "net_savings": -1063.8
+  },
+  "final": {
+    "threshold": 0.71,
+    "accuracy": 0.747,
+    "precision": 0.3333,
+    "recall": 0.002,
+    "f1": 0.0039,
+    "roc_auc": 0.6078,
+    "pr_auc": 0.3345,
+    "tn": 1493,
+    "fp": 2,
+    "fn": 504,
+    "tp": 1,
+    "total_cost": 9092.7,
+    "cost_without_model": 9090.0,
+    "net_savings": -2.7
+  },
+  "meta": {
+    "n_train": 8000,
+    "n_test": 2000,
+    "test_return_rate": 0.2525,
+    "threshold_selection": "5-fold OOF en train, maximiza ahorro neto"
+  }
+}
