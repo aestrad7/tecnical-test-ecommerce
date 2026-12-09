@@ -21,8 +21,10 @@ Desafío de Data Science para predicción de devoluciones en plataforma e-commer
 │   ├── GUIA_RAPIDA.md                 # Guía rápida del proyecto
 │   └── *.pdf                          # PDF del desafío original
 │
-├── pyproject.toml                 # Configuración de Poetry
-├── poetry.lock                    # Lock file de dependencias
+├── src/                           # Pipeline: data, features, models, evaluate, train
+├── Makefile                       # make train
+├── pyproject.toml                 # Dependencias (uv, package = false)
+├── uv.lock                        # Lock file de dependencias
 ├── .gitignore                     # Archivos ignorados por Git
 └── README.md                      # Este archivo
 ```
@@ -32,7 +34,8 @@ Desafío de Data Science para predicción de devoluciones en plataforma e-commer
 ### 1. Activar el entorno
 
 ```bash
-poetry shell
+uv sync
+source .venv/bin/activate
 ```
 
 ### 2. Iniciar Jupyter Notebook
@@ -90,17 +93,20 @@ Lee `docs/GUIA_RAPIDA.md` para:
 ## Comandos Útiles
 
 ```bash
-# Ver dependencias
-poetry show
+# Instalar entorno
+uv sync
+
+# Entrenar los 3 modelos y guardar métricas/artefactos
+make train
 
 # Agregar librería
-poetry add nombre-libreria
+uv add nombre-libreria
 
 # Actualizar dependencias
-poetry update
+uv lock --upgrade
 
 # Ejecutar script
-poetry run python script.py
+uv run python script.py
 
 # Salir del entorno
 exit
